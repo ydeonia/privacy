@@ -5,3 +5,4 @@
 | JezzBall Classic Recharged | [View](jezzball-classic.md) |
 | TrafficWatch | [View](trafficwatch.md) |
 | Ekadashi Notifier | [View](ekadashi-notifier.md) |
+| Trap Me | [View](trap-me.md) |
