@@ -26,4 +26,4 @@ If this policy changes, the new version will be posted on this page.
 
 ## Contact
 
-Questions: contact@tebibyteinfotech.com
+Questions: vedagames@tebibyteinfotech.com
