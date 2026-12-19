@@ -7,3 +7,5 @@
 | Ekadashi Notifier | [View](ekadashi-notifier.md) |
 | Trap Me | [View](trap-me.md) |
 | Terra Defence | [View](terra-defence.md) |
+| Thunderclad | [View](thunderclad.md) |
+| Hive Breach | [View](hivebreach.md) |
