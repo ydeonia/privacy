@@ -13,3 +13,4 @@
 | Bounce Ball | [View](bounce-ball.md) |
 | Crater Clash | [View](crater-clash.md) |
 | Iron Convoy | [View](ironconvoy.md) |
+| Crate Cove | [View](cratecove.md) |
