@@ -4,7 +4,7 @@
 
 **Developer:** Tebibyte Infotech Pvt Ltd
 **App:** Ekadashi Notifier (shown on your phone as "Ekadashi")
-**Package:** com.ydeonia.ekadashi
+**Package:** com.vedalabs.ekadashi
 
 ---
 
