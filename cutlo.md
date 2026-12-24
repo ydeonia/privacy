@@ -10,9 +10,9 @@
 
 ## 1. In Short
 
-Your videos, photos, sounds and projects stay on your device. Cutlo has no accounts, no ads and no tracking, and we run no server that receives your information.
+Your videos, photos, sounds and projects stay on your device. Cutlo has no accounts, no ads and no tracking.
 
-Two things do leave your device: technical information that Google's ML Kit sends to Google, and whatever you choose to send to an AI company through your own account there. Both are described below.
+Three things can leave your device: technical information that Google's ML Kit sends to Google, whatever you choose to send to an AI company through your own account there, and a report if you send us one. All are described below.
 
 ## 2. What Stays on Your Device
 
@@ -36,6 +36,8 @@ When you do, your device sends the clip, photo or text you chose directly to tha
 - Any other service whose address you enter yourself
 
 Your keys are stored encrypted on your device. You can remove them at any time under Settings, Your AI.
+
+**Reporting an AI result.** If an AI makes something offensive or harmful, you can report it to us in the app. We then receive the reason you pick, your note if you write one, which tool and AI were used, and the words you gave it or the titles it wrote. We do not receive your photo, your video, your key, your name or your email address, unless you put them in the note or send the report by email. We use reports only to look into the problem and improve the app, and keep them no longer than that takes.
 
 ## 4. Third-Party Services
 
@@ -63,7 +65,7 @@ Cutlo is meant for people aged 13 and over, and we do not knowingly collect pers
 
 What Cutlo keeps is on your device, protected by its security features. Delete a project in the app, then empty it under Settings, Deleted projects. Uninstalling Cutlo removes everything the app kept on your device. Videos you exported stay in your gallery until you delete them.
 
-We hold none of your videos, photos or projects, so there is nothing for us to delete. To delete what an AI company holds, use that company's website.
+We hold none of your videos, photos or projects, so there is nothing for us to delete. To have a report deleted sooner, write to us and say when you sent it and what it was about. To delete what an AI company holds, use that company's website.
 
 ## 8. Changes to This Policy
 
