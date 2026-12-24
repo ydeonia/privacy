@@ -19,4 +19,4 @@
 | Cutlo | [View](cutlo.md) |
 | Nirava | [View](nirava.md) |
 | Veda PDF Editor | [View](veda-pdf-editor.md) |
-| Block Crush | [View](blockcrush.md) |
+| Blockaduel | [View](blockcrush.md) |
