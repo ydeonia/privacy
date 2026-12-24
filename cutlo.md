@@ -12,18 +12,20 @@
 
 Your videos, photos, sounds and projects stay on your device. Cutlo has no accounts, no ads and no tracking.
 
-Three things can leave your device: technical information that Google's ML Kit sends to Google, whatever you choose to send to an AI company through your own account there, and a report if you send us one. All are described below.
+The version of Cutlo on Google Play sends one thing by itself: technical information from Google's ML Kit to Google. Test versions also have AI tools that you can connect to an AI company with your own key. Then whatever you choose to send to that company, and a report if you send us one, leave your device too. All are described below.
 
 ## 2. What Stays on Your Device
 
 - The videos, photos and sounds you add, and the projects you make. Exported videos are saved to your gallery and go elsewhere only when you share them
 - Voice recordings. The microphone is used only while you record a voiceover
 - Captions made from speech. Your device turns the speech into text itself
-- Your settings, and the count of what you made with AI tools
+- Your settings, and in test versions the count of what you made with AI tools
 
 If your device's own backup is turned on, it may keep a copy of your Cutlo settings and your own filters. We cannot see it. Your AI keys are left out of backups.
 
 ## 3. AI Tools, If You Choose to Use Them
+
+**These tools are in test versions of Cutlo only.** The public version on Google Play does not have them yet, so this part does not apply to it.
 
 Some tools, such as sharpening a video, restyling a photo and translating captions, run at an AI company that you pick and connect with your own key. Nothing is sent until you connect one and use such a tool.
 
@@ -54,12 +56,12 @@ Your keys are stored encrypted on your device. You can remove them at any time u
 - **Microphone:** to record a voiceover, only while you record
 - **Notifications:** to show the progress of an export and tell you when it is done
 - **Running in the background:** to finish an export you started while you use another app
-- **Internet access:** for purchases, fonts, ML Kit and the AI tools you connect
+- **Internet access:** for purchases, fonts and ML Kit, and for the AI tools in test versions
 - **Storage (Android 9 and older only):** to save exported videos to your gallery
 
 ## 6. Children's Privacy
 
-Cutlo is meant for people aged 13 and over, and we do not knowingly collect personal information from anyone, including children. The AI companies above set their own age limits, and several ask for 18 and over.
+Cutlo is meant for people aged 13 and over, and we do not knowingly collect personal information from anyone, including children. The AI companies named above set their own age limits, and several ask for 18 and over.
 
 ## 7. Keeping and Deleting Your Information
 
