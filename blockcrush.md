@@ -1,16 +1,16 @@
-# Privacy Policy — Block Crush
+# Privacy Policy — Blockaduel
 
 **Last updated: December 24, 2026**
 
 **Developer:** Tebibyte Infotech Pvt Ltd (Veda Games)  
-**App:** Block Crush  
+**App:** Blockaduel  
 **Package:** com.vedagames.blockcrush
 
 ---
 
 ## 1. In Short
 
-Block Crush has no accounts, no ads and no tracking. It never asks for your name, email, phone number, location or contacts. Your game is saved on your phone. Information about your game goes to our server only when you choose Play Online, and the server does not store it.
+Blockaduel has no accounts, no ads and no tracking. It never asks for your name, email, phone number, location or contacts. Your game is saved on your phone. Information about your game goes to our server only when you choose Play Online, and the server does not store it.
 
 ## 2. What Stays on Your Phone
 
