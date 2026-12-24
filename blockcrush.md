@@ -2,8 +2,8 @@
 
 **Last updated: December 24, 2026**
 
-**Developer:** Tebibyte Infotech Pvt Ltd (Veda Games)
-**App:** Block Crush
+**Developer:** Tebibyte Infotech Pvt Ltd (Veda Games)  
+**App:** Block Crush  
 **Package:** com.vedagames.blockcrush
 
 ---
@@ -41,7 +41,7 @@ Our server uses this only to run the match and keeps it in memory, not in a data
 
 ## 4. Companies That Help Us
 
-**Cloudflare** runs our game server. It handles your internet connection, including your IP address, when you play online, and may do so in other countries.
+**Cloudflare** runs our game server. It handles your internet connection, including your IP address, when you play online, and may do so in other countries.  
 Privacy policy: https://www.cloudflare.com/privacypolicy/
 
 **Google Play** handles coin purchases.
@@ -76,5 +76,5 @@ We may update this policy, for example when the game changes. The date at the to
 
 If you have a question about this policy, write to us. We use your email address only to answer you.
 
-**Email:** vedagames@tebibyteinfotech.com
+**Email:** vedagames@tebibyteinfotech.com  
 **Developer:** Tebibyte Infotech Pvt Ltd
