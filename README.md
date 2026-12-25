@@ -27,3 +27,4 @@
 | Clean Home | [View](cleanhome.md) |
 | Hidden TV Menu | [View](hiddentvmenu.md) |
 | Astra Yuddha | [View](astrayuddha.md) |
+| Paper Toss | [View](papertoss.md) |
