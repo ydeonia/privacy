@@ -21,3 +21,4 @@
 | Veda PDF Editor | [View](veda-pdf-editor.md) |
 | Blockaduel | [View](blockcrush.md) |
 | Dashcam | [View](dashcam.md) |
+| Rokad | [View](rokad.md) |
