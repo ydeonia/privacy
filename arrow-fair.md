@@ -31,7 +31,7 @@ Our app uses the following third-party service:
 
 ## 3. Children's Privacy
 
-Arrow Fair is suitable for all ages. We do not collect personal information from anyone, including children under 13. There are no ads, no chat and no links to other websites. In-app purchases go through Google Play, where a parent can require approval or a password for every purchase.
+Arrow Fair is suitable for all ages. We do not collect personal information from anyone, including children under 13. There are no ads and no chat. The only link in the game opens this policy. In-app purchases go through Google Play, where a parent can require approval or a password for every purchase.
 
 ## 4. Data Security
 
