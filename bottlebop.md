@@ -37,7 +37,7 @@ Parents and guardians can contact us at the address below with any question.
 
 ## 4. Data Security
 
-Game data is stored on your device and protected by its security features. Uninstalling the app, clearing its data, or choosing "Erase progress" in the game's settings removes it from your device.
+Game data is stored on your device and protected by its security features. Uninstalling the app or clearing its data removes it from your device. Choosing "Erase progress" in the game's settings clears everything except your settings and the purchase tokens, which are kept so that an item is not given twice.
 
 ## 5. Changes to This Policy
 
