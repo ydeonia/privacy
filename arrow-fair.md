@@ -45,7 +45,7 @@ We may update this Privacy Policy from time to time. Changes will be reflected i
 
 If you have questions about this Privacy Policy, contact us at:
 
-**Email:** support@vedalabs.in
+**Email:** vedagames@tebibyteinfotech.com
 **Developer:** Tebibyte Infotech Pvt Ltd
 
 ---
