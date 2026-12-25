@@ -54,7 +54,7 @@ Settings, Delete everything removes all of it from your phone. Uninstalling Roka
 
 ## 8. Children
 
-Rokad is meant for people aged 13 and over. We do not knowingly collect personal information from anyone, including children.
+Rokad is meant for people aged 18 and over. We do not knowingly collect personal information from anyone, including children.
 
 ## 9. Changes
 
