@@ -26,3 +26,4 @@
 | Couch Browser for TV | [View](couchbrowser.md) |
 | Clean Home | [View](cleanhome.md) |
 | Hidden TV Menu | [View](hiddentvmenu.md) |
+| Astra Yuddha | [View](astrayuddha.md) |
