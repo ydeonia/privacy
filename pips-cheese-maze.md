@@ -1,16 +1,16 @@
-# Privacy Policy — Mouse & Cheese
+# Privacy Policy — Pip's Cheese Maze
 
 **Last updated: December 26, 2026**
 
 **Developer:** Tebibyte Infotech Pvt Ltd (Veda Games)
-**App:** Mouse & Cheese
+**App:** Pip's Cheese Maze
 **Package:** com.vedagames.mousecheese
 
 ---
 
 ## 1. Information We Collect
 
-Mouse & Cheese does **NOT** collect any personal information. There is no registration, no login, no ads, no analytics and no in-app purchases. The game never uses the internet, so it sends nothing to us or to anyone else.
+Pip's Cheese Maze does **NOT** collect any personal information. There is no registration, no login, no ads, no analytics and no in-app purchases. The game never uses the internet, so it sends nothing to us or to anyone else.
 
 ### Data stored locally on your device:
 - Game progress (levels, stars, cheeses, badges and your run of perfect levels)
@@ -24,7 +24,7 @@ The game uses no third-party services.
 
 ## 3. Children's Privacy
 
-Mouse & Cheese is suitable for children. We do not collect personal information from anyone, including children under 13. There are no ads, no chat, no purchases and no links to other apps or websites.
+Pip's Cheese Maze is suitable for children. We do not collect personal information from anyone, including children under 13. There are no ads, no chat, no purchases and no links to other apps or websites.
 
 ## 4. Data Security and Deleting Your Data
 
