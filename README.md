@@ -28,3 +28,4 @@
 | Hidden TV Menu | [View](hiddentvmenu.md) |
 | Astra Yuddha | [View](astrayuddha.md) |
 | Paper Toss | [View](papertoss.md) |
+| Mouse & Cheese | [View](mouse-cheese.md) |
