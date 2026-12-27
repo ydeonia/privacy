@@ -1,6 +1,6 @@
 # Couch Browser privacy policy
 
-Last updated: 25 December 2026
+Last updated: 27 December 2026
 
 Couch Browser for TV (com.vedalabs.couchbrowser) is made by Tebibyte Infotech Pvt Ltd (Vedalabs). We don't collect any information about you, and the app has no ads, login or tracking of its own.
 
@@ -9,6 +9,8 @@ Couch Browser for TV (com.vedalabs.couchbrowser) is made by Tebibyte Infotech Pv
 **Websites you visit.** Pages open directly between your TV and the website, as in any browser. Each website has its own privacy policy, and can use cookies.
 
 **Searches.** What you search for goes to the search engine chosen in Settings. If you search by voice, the app asks to use the microphone. It only listens after you press the microphone button, and stops when you finish speaking. Your TV's own voice service, usually Google's, turns your speech into text, and may send the sound to its maker to do that. The app doesn't keep recordings, and websites can't use the microphone.
+
+**Typing with your phone.** This is off until you turn it on in Menu > Type with your phone. Your TV then shows a code, and a phone that opens it gets a small page from your TV, over your home network. What you type there goes straight from the phone to the TV and into the box you chose. We receive none of it, and the app keeps no copy of its own, though pages you open are added to your history as usual. The text is scrambled with a key that is in the code. Anyone on your home network who has the code can type on the TV while the browser is on screen, until you choose Turn off. That deletes the key.
 
 **Your own server.** If you set one in Settings, web pages go through it, and whoever runs it can see which sites you visit. File downloads and the ad list don't go through it.
 
