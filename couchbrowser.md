@@ -4,7 +4,7 @@ Last updated: 27 December 2026
 
 Couch Browser for TV (com.vedalabs.couchbrowser) is made by Tebibyte Infotech Pvt Ltd (Vedalabs). We don't collect any information about you, and the app has no ads, login or tracking of its own.
 
-**What stays on your TV.** Your bookmarks, history, open tabs, downloads and settings are kept on your TV. You can clear your browsing data in Menu > Settings. If backup is turned on for your TV, Android may keep a copy in your own Google account.
+**What stays on your TV.** Your bookmarks, history, open tabs, downloads and settings are kept on your TV. So is how far you got in long videos, so that you can continue them, except in private tabs. If you set a PIN, it is kept only in a scrambled form. You can clear your browsing data in Menu > Settings. If backup is turned on for your TV, Android may keep a copy in your own Google account.
 
 **Websites you visit.** Pages open directly between your TV and the website, as in any browser. Each website has its own privacy policy, and can use cookies.
 
@@ -20,7 +20,7 @@ Couch Browser for TV (com.vedalabs.couchbrowser) is made by Tebibyte Infotech Pv
 
 **The browser engine.** Pages are shown by Android System WebView, which is made by Google and comes with your TV. It may check web addresses against Google's list of dangerous sites.
 
-**Deleting your data.** Menu > Settings > Clear browsing data removes your history, cookies and site data. Uninstalling the app removes everything it keeps on your TV. A copy in Android's own backup is deleted in your Google account.
+**Deleting your data.** Menu > Settings > Clear browsing data removes your history, your places in videos, cookies and site data. Uninstalling the app removes everything it keeps on your TV. A copy in Android's own backup is deleted in your Google account.
 
 **Children.** Couch Browser is meant for people aged 18 and over. We don't knowingly collect personal information from anyone, including children.
 
