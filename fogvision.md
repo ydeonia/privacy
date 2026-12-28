@@ -2,7 +2,7 @@
 
 Last updated: 28 December 2026
 
-FogVision (com.vedalabs.foggvision) is made by Tebibyte Infotech Pvt Ltd (Vedalabs). We don't collect any information about you, and the app has no ads, login or tracking.
+FogVision (com.vedalabs.fogvision) is made by Tebibyte Infotech Pvt Ltd (Vedalabs). We don't collect any information about you, and the app has no ads, login or tracking.
 
 **Camera.** The live picture is processed on your phone to reduce fog and to detect people, animals and vehicles. It is never uploaded. A picture is saved only when you take one, with the camera button or by saying "take the picture". It goes into your phone's gallery, where other apps you allow to see your photos can see it too.
 
