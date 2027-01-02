@@ -31,3 +31,4 @@
 | Pip's Cheese Maze | [View](pips-cheese-maze.md) |
 | FogVision | [View](fogvision.md) |
 | Car Infotainment Launcher | [View](car-infotainment-launcher.md) |
+| Dot Pals | [View](dotpals.md) |
